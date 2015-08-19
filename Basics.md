@@ -22,7 +22,7 @@ A Figure combines Rhythm, Melody, and Instrument, specifying that the notes and 
 
 # Why are Rhythm and Melody separate?
 
-Rhythm and Melody are represented separately because there are many situations in which it is convenient to treat them separately.  For example, specifying a rhythm pattern, and then a series of notes, without having to think about them at the same time.  Also, when using a MIDI keyboard to audition parts for the composition, a new figure can be created by playing the melody without the rhythm, and then "tapping" the correct rhythm (without regard to which notes are played), and then combining the intended melody with the intended rhythm.
+Rhythm and Melody are represented separately because there are many situations in which it is convenient to treat them separately.  For example, specifying a rhythm pattern, and then a series of notes, without having to think about them at the same time.  Also, when using a MIDI keyboard to audition parts for the composition, a new figure can be created by playing the melody without the rhythm, and then (as a separate step) "tapping" the correct rhythm (without regard to which notes are played), and then combining the intended melody with the intended rhythm.
 
 # A simple example
 
