@@ -1,0 +1,29 @@
+# Introduction
+
+FunWithSound is a library that makes it easy to create music compositions using Java or [Processing](https://processing.org/).  The idea is that the Java or Processing program creates a composition consisting of rhythms and melodies, and the library plays the composition using the [Gervill](https://java.net/projects/gervill/pages/Home) software synthesizer.
+
+The main user-visible component of the library is the Composer class, which provides methods to create the elements of the composition.  These methods form a simple domain-specific language for music composition.
+
+This page provides an overview of FunWithSound, and provides some example code.  See the [[Reference]] page for the full details of the classes and methods provided by FunWithSound.
+
+# Basics
+
+Each composition has a tempo and a scale.  The tempo specifies how many beats per minute and beats per measure there are within the composition.  The scale specifies a starting note and a scale type (major, natural minor, harmonic minor, or melodic minor.)
+
+The main elements of a FunWithSound composition are Rhythm, Melody, Instrument, and Figure.
+
+A Rhythm is a sequence of Strikes.  Each Strike specifies a beat number, a duration, and (optionally) a velocity.  The beat number is relative to the start of a measure, and specifies when the strike starts.  The duration specifies how long the strike lasts.  The velocity specifies how forcefully the played note is struck (higher velocity means a louder note.)
+
+A Melody is a sequence of Chords.  Each Chord consists of one or more notes.  Notes are generally selected from the composition's scale, but could also indicate absolute pitches.
+
+An Instrument represents a synthesized musical instrument that will play sounds corresponding to a combination of Rhythm and Melody.  Currently, Instruments are selected from the [GM1 Sound Set](http://www.midi.org/techspecs/gm1sound.php), which is a standard set of instrument sounds supported by MIDI synthesizers.  By default, instruments are rendered using Gervill's built-in "emergency" soundbank.  Optionally, instruments may be loaded from a soundfont (SF2 file).
+
+A Figure combines Rhythm, Melody, and Instrument, specifying that the notes and chords in the Melody are to be played by the Instrument according the the specified Rhythm.
+
+# Why are Rhythm and Melody separate?
+
+Rhythm and Melody are represented separately because there are many situations in which it is convenient to treat them separately.  For example, specifying a rhythm pattern, and then a series of notes, without having to think about them at the same time.  Also, when using a MIDI keyboard to audition parts for the composition, a new figure can be created by playing the melody without the rhythm, and then "tapping" the correct rhythm (without regard to which notes are played), and then combining the intended melody with the intended rhythm.
+
+# A simple example
+
+TODO
