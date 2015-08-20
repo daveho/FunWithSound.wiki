@@ -125,3 +125,28 @@ an(notes) | Create a Chord with one or more [MIDI note number](http://newt.phys.
 m(notesOrChords) | Create a Melody consisting of the specified sequence of single notes or Chords; any single notes specified as integers are chosen from the composition's scale
 xn(octave,chord) | Shift a Chord up or down by specified octave shift
 xm(octave,melody) | Shift a Melody up or down by specified octave shift
+
+Examples:
+
+```java
+// A Melody created from a sequence of single notes
+// chosen from the composition's scale
+Melody tm = m(
+  4, 7, 8, 9,
+  9, 8, 10, 9, 4, 3,
+  9, 7, 8, 3, 2,
+  6, 7
+);
+
+// A Melody that is a mixture of single notes and multiple-note Chords
+// chosen from the composition's scale
+Melody low = m(
+  -7, -6, n(-7, -5), -4, n(-5, -3), n(-6, -2), n(-6, -1), n(-5, 0)
+);
+
+// A Melody whose notes are specified by absolute MIDI note numbers
+// (this was captured live from a MIDI keyboard)
+Melody bassm = m(
+  an(29), an(34), an(32), an(32), an(32), an(32), an(34)
+);
+```
