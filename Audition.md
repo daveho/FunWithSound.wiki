@@ -1,6 +1,6 @@
 # Auditioning a live part
 
-If you have a MIDI keyboard connected to your computer, you can play a live part along with your composition.  Simply create an Instrument for the live part (by calling either the `instr` or `percussion` methods), and then add the following call to your composition code:
+If you have a MIDI keyboard connected to your computer, you can play a live part along with your composition.  Simply create an Instrument for the live part (by calling either the `instr` or `percussion` method), and then add the following call to your composition code:
 
 ```java
 // liveInstr is the instrument you want to play live
