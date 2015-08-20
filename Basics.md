@@ -52,3 +52,17 @@ Figure tf = f(tr, tm, organ);
 
 add1(tf);
 ```
+
+Let's analyze this code.
+
+```java
+tempo(200, 8);
+```
+
+This call sets the tempo of the composition.  The first value, 200, specifies the number of beats per minute.  The second number, 8, specifies the number of beats per measure.
+
+```java
+major(51); //  E flat major
+```
+
+This call sets the scale of the composition to E flat major.  The value 51 is the [midi note number](http://newt.phys.unsw.edu.au/jw/notes.html) for E flat.  Minor scales can also be specified using the methods `naturalMinor`, `harmonicMinor`, and `melodicMinor`.
