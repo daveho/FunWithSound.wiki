@@ -3,7 +3,8 @@
 If you have a MIDI keyboard connected to your computer, you can play a live part along with your composition.  Simply create an Instrument for the live part (by calling either the `instr` or `percussion` methods), and then add the following call to your composition code:
 
 ```java
-audition(liveInstr); // where liveInstr is the instrument you want to play live
+// liveInstr is the instrument you want to play live
+audition(liveInstr);
 ```
 
 As the composition plays, you can use the MIDI keyboard to play along.  When the program finishes, you should see program output similar to the following:
