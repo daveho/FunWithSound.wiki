@@ -63,7 +63,7 @@ For the methods that load a soundfont, if the soundfont file is not found, the d
 
 Percussion Instruments work differently than normal Instruments: for a percussion Instrument, note numbers specify different percussion sounds rather than pitches of a single instrument.  See the [GM1 Percussion Keymap](http://www.midi.org/techspecs/gm1sound.php#percussion) for details.
 
-In general, distinct Instruments should be used for figures in the composition that will be played at the same time.  The volume of instruments can be modified individually.
+In general, distinct Instruments should be used for figures in the composition that will be played at the same time.  The volume each instrument can be controlled individually.
 
 Examples:
 
