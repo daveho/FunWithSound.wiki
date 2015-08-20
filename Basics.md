@@ -159,3 +159,5 @@ void setup() {
 void draw() {
 }
 ```
+
+Here are links to the full source code for both programs: [WachetAuf.java](https://github.com/daveho/FunWithSound/blob/master/FunWithSound/demo/io/github/daveho/funwithsound/demo/WachetAuf.java) (Java), [WachetAuf.pde](https://github.com/daveho/FunWithSound/blob/master/FunWithSoundProcessingLib/examples/WachetAuf/WachetAuf.pde) (Processing).
