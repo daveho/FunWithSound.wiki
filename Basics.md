@@ -93,4 +93,16 @@ Melody tm = m(
 );
 ```
 
-This part creates a Melody, and assigns it to the variable `tm`.  A Melody is a sequence of Chords, where each Chord consists of one or more notes.  As a special case, single integer values can be used to specify single notes.  The notes are chosen from the composition's scale: 0 is the root note of the scale, 1 is the note following the root note, etc.  Because scales have seven notes, note number 7 is one octave above the root note.  Negative values are possible: -1 is the note preceeding the root note.
+This part creates a Melody, and assigns it to the variable `tm`.  A Melody is a sequence of Chords, where each Chord consists of one or more notes.  As a special case, single integer values can be used to specify single notes.  The notes are chosen from the composition's scale: 0 is the root note of the scale, 1 is the note following the root note, etc.  Because scales have seven notes, note number 7 is one octave above the root note.  Negative values are possible: -1 is the note preceding the root note.
+
+```java
+Figure tf = f(tr, tm, organ);
+```
+
+This part creates a Figure from the Rhythm, Melody, and Instruments previously specified, and assigns it to the variable `tf`.  Figures are the basic playable elements of compositions.
+
+```java
+add(tf);
+```
+
+This part adds the Figure `tf` to the composition, and advances the current measure counter by the length (in measures) of the Figure or Figures added to the composition.
