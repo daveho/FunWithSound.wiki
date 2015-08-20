@@ -117,7 +117,7 @@ Rhythm bassr = r(
 Rhythm basichihatr = rr(p(0, 88), 1, 8);
 ```
 
-# Creating Melodies
+## Creating Melodies
 
 A Melody is a sequence of Chords.  Each Chord specifies one or more notes.  The following methods are used to specify notes, Chords, and Melodies.
 
