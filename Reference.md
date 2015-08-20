@@ -144,6 +144,9 @@ Melody low = m(
   -7, -6, n(-7, -5), -4, n(-5, -3), n(-6, -2), n(-6, -1), n(-5, 0)
 );
 
+// Create a Melody by shifting the "low" melody up by 1 octave
+Melody mid = xm(1, low);
+
 // A Melody whose notes are specified by absolute MIDI note numbers
 // (this was captured live from a MIDI keyboard)
 Melody bassm = m(
