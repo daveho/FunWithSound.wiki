@@ -26,3 +26,15 @@ percussion(fileName) | Create a percussion Instrument by loading a soundfont spe
 For the methods that load a soundfont, if the soundfont file is not found, the default Gervill instrument sounds are used.
 
 Percussion Instruments work differently than normal Instruments: for a percussion Instrument, note numbers specify different percussion sounds rather than pitches of a single instrument.  See the [GM1 Percussion Keymap](http://www.midi.org/techspecs/gm1sound.php#percussion) for details.
+
+Examples:
+
+```java
+String ARACHNO = "/home/dhovemey/SoundFonts/arachno/Arachno SoundFont - Version 1.0.sf2";
+String M1 = "/home/dhovemey/SoundFonts/m1/HS M1 Drums.sf2";
+
+Instrument vibes = instr(12);         // use built-in Gervill instrument sounds
+Instrument bass = instr(ARACHNO, 39); // load a soundfont
+Instrument kick = percussion();       // use built-in Gervill percussion sounds
+Instrument hihat = percussion(M1);    // use percussion sounds from a soundfont
+```
