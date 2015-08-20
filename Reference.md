@@ -30,11 +30,20 @@ Percussion Instruments work differently than normal Instruments: for a percussio
 Examples:
 
 ```java
-String ARACHNO = "/home/dhovemey/SoundFonts/arachno/Arachno SoundFont - Version 1.0.sf2";
-String M1 = "/home/dhovemey/SoundFonts/m1/HS M1 Drums.sf2";
+String ARACHNO =
+  "/home/dhovemey/SoundFonts/arachno/Arachno SoundFont - Version 1.0.sf2";
+String M1 =
+  "/home/dhovemey/SoundFonts/m1/HS M1 Drums.sf2";
 
-Instrument vibes = instr(12);         // use built-in Gervill instrument sounds
-Instrument bass = instr(ARACHNO, 39); // load a soundfont
-Instrument kick = percussion();       // use built-in Gervill percussion sounds
-Instrument hihat = percussion(M1);    // use percussion sounds from a soundfont
+// use built-in Gervill instrument sounds, using patch 12
+Instrument vibes = instr(12);
+
+// load a soundfont, using patch 39
+Instrument bass = instr(ARACHNO, 39);
+
+// use built-in Gervill percussion sounds
+Instrument kick = percussion();
+
+// use percussion sounds from a soundfont
+Instrument hihat = percussion(M1);
 ```
