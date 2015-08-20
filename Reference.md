@@ -10,7 +10,8 @@ Parameter | Description
 --------- | -----------
 patch | An integer specifying a MIDI patch number in the range 1..128
 fileName | A string specifying a filename (generally, to specify a soundfont file)
-note | An integer specifying a [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html)
+note | An integer note number: could specify a [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html) or a note within the current scale, depending on what method is being used
+notes | A sequence of one or more integer note numbers
 beat | A real number specifying a beat number within a measure (0 for first beat)
 duration | A real number specifying a duration measured in beats
 velocity | A strike velocity in the range 0..127
@@ -19,15 +20,26 @@ strikes | A sequence of 1 or more Strikes
 n | An integer count
 spacing | A real number specifying spacing between Strikes, measured in beats
 
+
 ## Specifying tempo and scale
 
 Method | Description
 ------ | -----------
 tempo(beatsPerMinute,beatsPerMeasure) | Specify the composition's beats per minute (absolute tempo) and beats per measure
-major(note) | Use a major scale with the specified note as the root
-naturalMinor(note) | Use a natural minor scale with the specified note as the root
-harmonicMinor(note) | Use a harmonic minor scale with the specified note as the root
-melodicMinor(note) | Use a melodic minor scale with the specified note as the root
+major(note) | Use a major scale with the specified MIDI note number as the root
+naturalMinor(note) | Use a natural minor scale with the specified MIDI note number as the root
+harmonicMinor(note) | Use a harmonic minor scale with the specified MIDI note number as the root
+melodicMinor(note) | Use a melodic minor scale with the specified MIDI note number as the root
+
+Example:
+
+```java
+// 220 beats per minute, 8 beats per measure
+tempo(220, 8);
+
+// use E flat major scale
+major(51);
+```
 
 ## Creating Instruments
 
@@ -97,3 +109,11 @@ Rhythm bassr = r(
 // to 88
 Rhythm basichihatr = rr(p(0, 88), 1, 8);
 ```
+
+# Creating Melodies
+
+A Melody is a sequence of Chords.  Each Chord specifies one or more notes.  The following methods are used to specify notes, Chords, and Melodies.
+
+Method | Description
+------ | -----------
+n(notes) | Create a Chord with one or more notes chosen from the composition's scale
