@@ -80,3 +80,18 @@ p(beat) | Create a percussive Strike at given beat using maximum velocity
 p(beat,velocity) | Create a percussive Strike at given beat using specified velocity
 r(strikes) | Create a Rhythm from a sequence of 1 or more Strikes
 rr(strike,spacing,n) | Create a Rhythm by creating n exact copies of given Strike, starting at the original Strike's start beat, separated by a number of beats specified by spacing
+
+Examples:
+
+```java
+// Create a Rhythm from a sequence of 7 Strikes
+// (this was captured live from a MIDI keyboard)
+Rhythm bassr = r(
+  s(0.000,2.365,79), s(2.1,0.709,101), s(3.5,0.7,110), s(4.45,0.184,118),
+  s(4.95,0.375,110), s(5.95,1.040,110), s(6.95,0.873,106));
+
+// Create a Rhythm with 8 percussive strikes, starting
+// from beat 0, separated by 1 beat, each with velocity set
+// to 88
+Rhythm basichihatr = rr(p(0, 88), 1, 8);
+```
