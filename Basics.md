@@ -65,4 +65,32 @@ This call sets the tempo of the composition.  The first value, 200, specifies th
 major(51); //  E flat major
 ```
 
-This call sets the scale of the composition to E flat major.  The value 51 is the [midi note number](http://newt.phys.unsw.edu.au/jw/notes.html) for E flat.  Minor scales can also be specified using the methods `naturalMinor`, `harmonicMinor`, and `melodicMinor`.
+This call sets the scale of the composition to E flat major.  The value 51 is the [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html) for E flat.  Minor scales can also be specified using the methods `naturalMinor`, `harmonicMinor`, and `melodicMinor`.
+
+```java
+Instrument organ = instr(20);
+```
+
+This line creates an instrument.  The value 20 is the MIDI patch number for church organ in the [GM1 sound set](http://www.midi.org/techspecs/gm1sound.php).  By default, instruments will use the Gervill synthesizer's built-in "emergency" patch set, which is a default set of instrument sounds.  Variations of the `instr` method are available to create instruments loaded from soundfonts.
+
+```java
+Rhythm tr = r(
+  s(0,2), s(2,1), s(3,1), s(4,1),
+  s(6, 2), s(8,2), s(10,2), s(12,2), s(14, 2), s(16,2),
+  s(18,1), s(19,1), s(20,1), s(22,2), s(24,2),
+  s(26,2), s(28,2)
+);
+```
+
+This part creates a Rhythm pattern, and assigns it to the variable `tr`.  The `r` method constructs a Rhythm from a sequence of Strikes.  Each strike is specified by a call to the `s` method, which takes two values: a starting beat number, and a duration in beats.  All start beats are relative to the start of a measure.
+
+```java
+Melody tm = m(
+  4, 7, 8, 9,
+  9, 8, 10, 9, 4, 3,
+  9, 7, 8, 3, 2,
+  6, 7
+);
+```
+
+This part creates a Melody, and assigns it to the variable `tm`.  A Melody is a sequence of Chords, where each Chord consists of one or more notes.  As a special case, single integer values can be used to specify single notes.  The notes are chosen from the composition's scale: 0 is the root note of the scale, 1 is the note following the root note, etc.  Because scales have seven notes, note number 7 is one octave above the root note.  Negative values are possible: -1 is the note preceeding the root note.
