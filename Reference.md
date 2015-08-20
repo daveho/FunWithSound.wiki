@@ -158,15 +158,20 @@ Melody bassm = m(
 
 ## Creating Figures
 
-A Figure combines a Rhythm, Melody, and Instrument.  A composition consists of Figures that are played at specified times.
+There are two kinds of Figures, "simple" and "group".
 
-The `f`, `pf`, and `xf` methods are used to create Figures.
+A "simple" Figure combines a Rhythm, Melody, and Instrument.  A composition ultimately consists of simple Figures that are played at specified times.
+
+A "group" Figure is a combination of one or more other Figures (either simple or group).  Group Figures are useful for combining several Figures so that they can be scheduled to play at the same time.
+
+The `f` and `pf` methods create new simple Figures. The `gf` method creates a group Figure by combining several existing Figures.  The `xf` method shifts the octave of an existing Figure (which can be either a simple or group Figure.)
 
 Method | Description
 ------ | -----------
 f(rhythm,melody,instr) | Create a Figure from specified Rhythm, Melody, and Instrument
 pf(rhythm,note,instr) | Create a percussion Figure by playing specified Rhythm using the percussion instrument sound chosen by the note (see [GM1 Percussion Key Map](http://www.midi.org/techspecs/gm1sound.php#percussion)) and the Instrument, which must be a percussion Instrument (created by one of the `percussion` methods)
 xf(octave,figure) | Transform the melody of a Figure by shifting it up or down by some number of octaves
+gf(figures) | Combine one or more Figures into a single group Figure
 
 Note that percussion Figures created by the `pf` method don't really specify a Melody, since they consist of the same percussion sound being repeated for each Strike in the Rhythm.  If you want to compose a percussion part consisting of multiple percussion sounds (e.g., bass drum and hihat), it is best to create multiple Figures, and schedule them to play at the same time.
 
