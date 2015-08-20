@@ -26,6 +26,7 @@ rhythm | A Rhythm
 melody | A Melody
 instr | An Instrument
 figure | A Figure
+figures | A sequence of one or more Figures
 
 ## Specifying tempo and scale
 
