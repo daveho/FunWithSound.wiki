@@ -4,7 +4,7 @@ FunWithSound is a library that makes it easy to create music compositions using 
 
 The main user-visible component of the library is the Composer class, which provides methods to create the elements of the composition.  These methods form a simple domain-specific language for music composition.
 
-This page provides an overview of FunWithSound, and provides some example code.  See the [[Reference]] page for the full details of the classes and methods provided by FunWithSound.
+This page provides an overview of FunWithSound, and provides some example code.  See the [[Reference]] page for more details on the composition methods provided by FunWithSound.
 
 # Basics
 
