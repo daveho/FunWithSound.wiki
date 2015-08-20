@@ -8,7 +8,7 @@ This page provides an overview of FunWithSound, and provides some example code. 
 
 # Basics
 
-Each composition has a tempo and a scale.  The tempo specifies how many beats per minute and beats per measure there are within the composition.  The scale specifies a starting note and a scale type (major, natural minor, harmonic minor, or melodic minor.)
+Each composition has a tempo and a scale.  The tempo specifies the composition's number of beats per minute and number of beats per measure.  The scale specifies a starting note and a scale type (major, natural minor, harmonic minor, or melodic minor.)
 
 The main elements of a FunWithSound composition are Rhythm, Melody, Instrument, and Figure.
 
