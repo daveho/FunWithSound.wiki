@@ -12,6 +12,7 @@ patch | An integer specifying a MIDI patch number in the range 1..128
 fileName | A string specifying a filename (generally, to specify a soundfont file)
 note | An integer note number: could specify a [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html) or a note within the current scale, depending on what method is being used
 notes | A sequence of one or more integer note numbers
+notesOrChords | A sequence of one or more note numbers and/or Chords
 beat | A real number specifying a beat number within a measure (0 for first beat)
 duration | A real number specifying a duration measured in beats
 velocity | A strike velocity in the range 0..127
@@ -19,7 +20,10 @@ strike | A single Strike
 strikes | A sequence of 1 or more Strikes
 n | An integer count
 spacing | A real number specifying spacing between Strikes, measured in beats
-
+octave | An integer octave shift: 1 is up one octave, -1 is down one octave, etc.
+chord | A single Chord
+melody | A Melody
+figure | A Figure
 
 ## Specifying tempo and scale
 
@@ -117,3 +121,7 @@ A Melody is a sequence of Chords.  Each Chord specifies one or more notes.  The 
 Method | Description
 ------ | -----------
 n(notes) | Create a Chord with one or more notes chosen from the composition's scale
+an(notes) | Create a Chord with one or more [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html)s: this method is useful for specifying notes that aren't part of the composition's scale, or for representing MIDI notes captured from a live audition
+m(notesOrChords) | Create a Melody consisting of the specified sequence of single notes or Chords; any single notes specified as integers are chosen from the composition's scale
+xn(octave,chord) | Shift a Chord up or down by specified octave shift
+xm(octave,melody) | Shift a Melody up or down by specified octave shift
