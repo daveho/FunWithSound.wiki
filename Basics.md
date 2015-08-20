@@ -106,3 +106,56 @@ add(tf);
 ```
 
 This part adds the Figure `tf` to the composition, and advances the current measure counter by the length (in measures) of the Figure or Figures added to the composition.
+
+# Putting together a complete program
+
+The code in the previous section demonstrates the use of the methods provided by the Composer class.  To create a complete program, some boilerplate is needed.
+
+Here is how to create a Java program to play a composition:
+
+```java
+import java.io.IOException;
+
+import javax.sound.midi.MidiUnavailableException;
+
+import io.github.daveho.funwithsound.*;
+
+public class WachetAuf extends Composer {
+  public void create() {
+    // Composition code, as shown above
+  }
+
+  public static void main(String[] args) throws MidiUnavailableException, IOException {
+    WachetAuf demo = new WachetAuf();
+    demo.create();
+    Player player = new Player();
+    player.setComposition(demo.getComposition());
+    player.play();
+  }
+}
+```
+
+Here is how to create a Processing sketch to play a composition:
+
+```processing
+import io.github.daveho.funwithsound.*;
+
+FunWithSound fws = new FunWithSound(this);
+
+class MyComp extends Composer {
+  void create() {
+    // Composition code, as shown above
+  }
+}
+
+MyComp c = new MyComp();
+
+void setup() {
+  size(400,400);
+  c.create();
+  fws.play(c);
+}
+
+void draw() {
+}
+```
