@@ -1,4 +1,4 @@
-Welcome to the FunWithSound wiki!
+Welcome to the FunWithSound wiki!  All of the information you need to create music using FunWithSound can be found here.
 
 [[Basics]] &mdash; An introduction to FunWithSound, with some basic examples, and a general explanation of how to create compositions using Java and Processing
 
