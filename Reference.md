@@ -22,3 +22,7 @@ instr(fileName) | Create an Instrument by loading a soundfont specified by the s
 instr(fileName,patch) | Create an Instrument by loading a soundfont specified by the given filename, using specified MIDI patch
 percussion() | Create a percussion Instrument using Gervill's default percussion sounds
 percussion(fileName) | Create a percussion Instrument by loading a soundfont specified by the given filename
+
+For the methods that load a soundfont, if the soundfont file is not found, the default Gervill instrument sounds are used.
+
+Percussion Instruments work differently than normal Instruments: for a percussion Instrument, note numbers specify different percussion sounds rather than pitches of a single instrument.  See the [GM1 Percussion Keymap](http://www.midi.org/techspecs/gm1sound.php#percussion) for details.
