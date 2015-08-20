@@ -182,3 +182,7 @@ Figure bassf = f(bassr, bassm, bass);
 // 42 is the MIDI percussion key (note) for closed hi-hat
 Figure basichihatf = pf(basichihatr, 42, drums);
 ```
+
+## Scheduling Figures to be played
+
+Figures are the building blocks of a composition.  The `add`, `add1`, and `at` methods schedule them to be played at specified times.
