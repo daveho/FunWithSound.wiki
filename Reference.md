@@ -172,8 +172,11 @@ Note that percussion Figures created by the `pf` method don't really specify a M
 Examples:
 
 ```java
+// Assume that bassr and basichihatr are Rhythms, bassm is a Melody,
+// and bass and drums are Instruments
+
 // Create a Figure from specified Rhythm, Melody, and Instrument
-final Figure bassf = f(bassr, bassm, bass);
+Figure bassf = f(bassr, bassm, bass);
 
 // Create a percussion Figure from specified Rhythm, note, and Instrument
 Figure basichihatf = pf(basichihatr, 42, drums);
