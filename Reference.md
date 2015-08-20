@@ -160,7 +160,7 @@ Melody bassm = m(
 
 A Figure combines a Rhythm, Melody, and Instrument.  A composition consists of Figures that are played at specified times.
 
-The `f` and `pf` methods are used to create Figures.
+The `f`, `pf`, and `xf` methods are used to create Figures.
 
 Method | Description
 ------ | -----------
