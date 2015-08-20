@@ -11,12 +11,15 @@ Parameter | Description
 patch | An integer specifying a MIDI patch number in the range 1..128
 fileName | A string specifying a filename (generally, to specify a soundfont file)
 note | An integer specifying a [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html)
+beat | A real number specifying a beat number within a measure (0 for first beat)
+duration | A real number specifying a duration measured in beats
+velocity | A strike velocity in the range 0..127
 
 ## Specifying tempo and scale
 
 Method | Description
 ------ | -----------
-tempo(beatsPerMinute, beatsPerMeasure) | Specify the composition's beats per minute (absolute tempo) and beats per measure
+tempo(beatsPerMinute,beatsPerMeasure) | Specify the composition's beats per minute (absolute tempo) and beats per measure
 major(note) | Use a major scale with the specified note as the root
 naturalMinor(note) | Use a natural minor scale with the specified note as the root
 harmonicMinor(note) | Use a harmonic minor scale with the specified note as the root
@@ -58,3 +61,16 @@ Instrument kick = percussion();
 // use percussion sounds from a soundfont
 Instrument hihat = percussion(M1);
 ```
+
+## Creating Rhythms
+
+A Rhythm is a sequence of Strikes, where each Strike indicates a start beat, duration, and velocity.
+
+Percussive strikes are a special form of Strike that should be used with percussion instruments.  They have no duration, since (in general) percussion "notes" are not sustained.
+
+Method | Description
+------ | -----------
+s(beat,duration) | Create a Strike starting at given beat and lasting for given duration, using the maximum velocity
+s(beat,duration,velocity) | Create a Strike starting at given beat and lasting for given duration, using a specified velocity
+p(beat) | Create a percussive Strike at given beat using maximum velocity
+p(beat,velocity) | Create a percussive Strike at given beat using specified velocity
