@@ -10,6 +10,17 @@ Parameter | Description
 --------- | -----------
 patch | An integer specifying a MIDI patch number in the range 1..128
 fileName | A string specifying a filename (generally, to specify a soundfont file)
+note | An integer specifying a [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html)
+
+## Specifying tempo and scale
+
+Method | Description
+------ | -----------
+tempo(beatsPerMinute, beatsPerMeasure) | Specify the composition's beats per minute (absolute tempo) and beats per measure
+major(note) | Use a major scale with the specified note as the root
+naturalMinor(note) | Use a natural minor scale with the specified note as the root
+harmonicMinor(note) | Use a harmonic minor scale with the specified note as the root
+melodicMinor(note) | Use a melodic minor scale with the specified note as the root
 
 ## Creating Instruments
 
