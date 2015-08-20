@@ -2,7 +2,7 @@ This page documents the methods provided by the Composer class.  It assumes that
 
 # Creating Instruments
 
-The variants of the `instr` method are used to create Instruments.
+The variants of the `instr` and `percussion` methods are used to create Instruments.
 
 Method | Description
 ------ | -----------
