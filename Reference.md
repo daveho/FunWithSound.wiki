@@ -22,7 +22,9 @@ n | An integer count
 spacing | A real number specifying spacing between Strikes, measured in beats
 octave | An integer octave shift: 1 is up one octave, -1 is down one octave, etc.
 chord | A single Chord
+rhythm | A Rhythm
 melody | A Melody
+instr | An Instrument
 figure | A Figure
 
 ## Specifying tempo and scale
@@ -153,3 +155,14 @@ Melody bassm = m(
   an(29), an(34), an(32), an(32), an(32), an(32), an(34)
 );
 ```
+
+## Creating Figures
+
+A Figure combines a Rhythm, Melody, and Instrument.  A composition consists of Figures that are played at specified times.
+
+The `f` and `pf` methods are used to create Figures.
+
+Method | Description
+------ | -----------
+f(rhythm,melody,instr) | Create a Figure from specified Rhythm, Melody, and Instrument
+pf(rhythm,note,instr) | Create a percussive Figure by playing specified Rhythm using the percussion instrument sound chosen by the note (see [GM1 Percussion Key Map](http://www.midi.org/techspecs/gm1sound.php#percussion)) and the Instrument, which must be a percussion Instrument (created by one of the `percussion` methods)
