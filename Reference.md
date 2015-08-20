@@ -14,6 +14,10 @@ note | An integer specifying a [MIDI note number](http://newt.phys.unsw.edu.au/j
 beat | A real number specifying a beat number within a measure (0 for first beat)
 duration | A real number specifying a duration measured in beats
 velocity | A strike velocity in the range 0..127
+strike | A single Strike
+strikes | A sequence of 1 or more Strikes
+n | An integer count
+spacing | A real number specifying spacing between Strikes, measured in beats
 
 ## Specifying tempo and scale
 
@@ -74,3 +78,5 @@ s(beat,duration) | Create a Strike starting at given beat and lasting for given 
 s(beat,duration,velocity) | Create a Strike starting at given beat and lasting for given duration, using a specified velocity
 p(beat) | Create a percussive Strike at given beat using maximum velocity
 p(beat,velocity) | Create a percussive Strike at given beat using specified velocity
+r(strikes) | Create a Rhythm from a sequence of 1 or more Strikes
+rr(strike,spacing,n) | Create a Rhythm by creating n exact copies of given Strike, starting at the original Strike's start beat, separated by a number of beats specified by spacing
