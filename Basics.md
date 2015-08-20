@@ -26,4 +26,29 @@ Rhythm and Melody are represented separately because there are many situations i
 
 # A simple example
 
-TODO
+FunWithSound programs can be written using Java or Processing.  In either case, the program will consist mainly of the method calls which build the composition, with a small amount of boilerplate code to play the composition.
+
+As an example, here is some code to create a composition with the opening figure of [Wachet auf, ruft uns die Stimme](https://en.wikipedia.org/wiki/Wachet_auf,_ruft_uns_die_Stimme,_BWV_140):
+
+```java
+tempo(200, 8);
+major(51); //  E flat major
+
+Instrument organ = instr(19);
+
+Rhythm tr = r(
+  s(0,2), s(2,1), s(3,1), s(4,1),
+  s(6, 2), s(8,2), s(10,2), s(12,2), s(14, 2), s(16,2),
+  s(18,1), s(19,1), s(20,1), s(22,2), s(24,2),
+  s(26,2), s(28,2)
+);
+Melody tm = m(
+  4, 7, 8, 9,
+  9, 8, 10, 9, 4, 3,
+  9, 7, 8, 3, 2,
+  6, 7
+);
+Figure tf = f(tr, tm, organ);
+
+add1(tf);
+```
