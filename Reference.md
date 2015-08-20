@@ -194,7 +194,7 @@ Figure basichihatf = pf(basichihatr, 42, drums);
 
 Figures are the building blocks of a composition.  There are a number of methods that will add Figures to a composition.
 
-One important concept is the *current measure*.  The current measure starts out as 0, which is the first measure of the composition.  All of the methods whose names begin with "add" increase the current measure.  So, a series of calls to the "add" methods will result in Figures being added sequentially.  In contrast, the `at` method schedules a figure to be played at a specific measure, without changing the current measure.
+One important concept is the *current measure*.  The current measure starts out as 0, which is the first measure of the composition.  All of the methods whose names begin with "add" increase the current measure.  So, a series of calls to the "add" methods will result in Figures being added to the composition sequentially.  In contrast, the `at` method schedules a figure to be played at a specific measure, without changing the current measure.
 
 The `add`, `addn`, `addseq`, and `addseqn` methods analyze the start beats of the Strikes contained in the Rhythms within the figure.  For example, if the `add` method is called, and the composition's tempo's number of beats per measure is 8, and the start beats of all Strikes in the added Rhythms are less than 8, then the current measure will increase by 1.  However, if the `add` measure is called, and any of the Strikes has a start beat greater than 8, then the current measure will increase by at least 2.  This is a useful property: it allows you to build the composition sequentially.
 
