@@ -230,3 +230,16 @@ Method | Description
 ------ | -----------
 v(instr,gain) | Change the volume of an instrument to the specified gain, effective at the beginning of the composition
 v(measure,instr,gain) | Change the volume of an instrument to the specified gain, effective at the beginning of the specified measure
+
+Examples:
+
+```java
+// Set the volume of the bass Instrument to 0.4
+// effective at the beginning of the composition
+v(bass, 0.4);
+
+// Change the volume of the bass Instrument to 0.6
+// at measure 8 (which is the ninth measure, since the
+// measures start at 0)
+v(8, bass, 0.6);
+```
