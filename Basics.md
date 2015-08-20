@@ -142,13 +142,13 @@ import io.github.daveho.funwithsound.*;
 
 FunWithSound fws = new FunWithSound(this);
 
-class MyComp extends Composer {
+class WachetAuf extends Composer {
   void create() {
     // Composition code, as shown above
   }
 }
 
-MyComp c = new MyComp();
+WachetAuf c = new WachetAuf();
 
 void setup() {
   size(400,400);
