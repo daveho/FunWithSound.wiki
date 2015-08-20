@@ -27,6 +27,7 @@ melody | A Melody
 instr | An Instrument
 figure | A Figure
 figures | A sequence of one or more Figures
+gain | A real number between 0.0 and 1.0, specifying an instrument volume
 
 ## Specifying tempo and scale
 
@@ -218,3 +219,14 @@ add1n(figure) | Equivalent to calling add1(figure) n times
 addseq(figures) | Equivalent to calling the `add` method for each Figure in the specified sequence of Figures
 addseqn(n,figures) | Equivalent to calling addseq(figures) n times
 at(measure,figure) | Schedule the given Figure to be played at the specified measure, without changing the current measure
+
+## Controlling Instrument volume
+
+You can change the volume of an Instrument using the `v` methods.
+
+Volumes are specified as "gain" values, where 0.0 means completely quiet, and 1.0 means full volume.
+
+Method | Description
+------ | -----------
+v(instr,gain) | Change the volume of an instrument to the specified gain, effective at the beginning of the composition
+v(measure,instr,gain) | Change the volume of an instrument to the specified gain, effective at the beginning of the specified measure
