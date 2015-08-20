@@ -166,6 +166,7 @@ Method | Description
 ------ | -----------
 f(rhythm,melody,instr) | Create a Figure from specified Rhythm, Melody, and Instrument
 pf(rhythm,note,instr) | Create a percussion Figure by playing specified Rhythm using the percussion instrument sound chosen by the note (see [GM1 Percussion Key Map](http://www.midi.org/techspecs/gm1sound.php#percussion)) and the Instrument, which must be a percussion Instrument (created by one of the `percussion` methods)
+xf(octave,figure) | Transform the melody of a Figure by shifting it up or down by some number of octaves
 
 Note that percussion Figures created by the `pf` method don't really specify a Melody, since they consist of the same percussion sound being repeated for each Strike in the Rhythm.  If you want to compose a percussion part consisting of multiple percussion sounds (e.g., bass drum and hihat), it is best to create multiple Figures, and schedule them to play at the same time.
 
