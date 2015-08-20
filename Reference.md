@@ -1,6 +1,17 @@
+# Composer reference
+
 This page documents the methods provided by the Composer class.  It assumes that you are familiar with the basic concepts introduced in the [[Basics]] page.
 
-# Creating Instruments
+## Method parameters
+
+In the description of the methods, the following standard parameter names are used.
+
+Parameter | Description
+--------- | -----------
+patch | An integer specifying a MIDI patch number in the range 1..128
+fileName | A string specifying a filename (generally, to specify a soundfont file)
+
+## Creating Instruments
 
 The variants of the `instr` and `percussion` methods are used to create Instruments.
 
