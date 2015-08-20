@@ -123,7 +123,7 @@ A Melody is a sequence of Chords.  Each Chord specifies one or more notes.  The 
 Method | Description
 ------ | -----------
 n(notes) | Create a Chord with one or more notes chosen from the composition's scale
-an(notes) | Create a Chord with one or more [MIDI note number](http://newt.phys.unsw.edu.au/jw/notes.html)s: this method is useful for specifying notes that aren't part of the composition's scale, or for representing MIDI notes captured from a live audition
+an(notes) | Create a Chord with one or more [MIDI note numbers](http://newt.phys.unsw.edu.au/jw/notes.html): this method is useful for specifying notes that aren't part of the composition's scale, or for representing MIDI notes captured from a live audition
 m(notesOrChords) | Create a Melody consisting of the specified sequence of single notes or Chords; any single notes specified as integers are chosen from the composition's scale
 xn(octave,chord) | Shift a Chord up or down by specified octave shift
 xm(octave,melody) | Shift a Melody up or down by specified octave shift
