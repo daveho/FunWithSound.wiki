@@ -3,3 +3,5 @@ Welcome to the FunWithSound wiki!
 [[Basics]] &mdash; An introduction to FunWithSound, with some basic examples, and a general explanation of how to create compositions using Java and Processing
 
 [[Reference]] &mdash; A reference for the methods in the `Composer` class, which form a simple domain-specific language for composing music
+
+[[Audition]] &mdash; Using FunWithSound with a MIDI keyboard to play a live part, and then add it to your composition
