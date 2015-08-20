@@ -178,6 +178,7 @@ Examples:
 // Create a Figure from specified Rhythm, Melody, and Instrument
 Figure bassf = f(bassr, bassm, bass);
 
-// Create a percussion Figure from specified Rhythm, note, and Instrument
+// Create a percussion Figure from specified Rhythm, note, and Instrument:
+// 42 is the MIDI percussion key (note) for closed hi-hat
 Figure basichihatf = pf(basichihatr, 42, drums);
 ```
