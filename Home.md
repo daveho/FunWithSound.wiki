@@ -6,4 +6,4 @@ Welcome to the FunWithSound wiki!
 
 [[Java]] &mdash; Using FunWithSound from Java code
 
-[[Processing]] &mdash; Using FunWithSound from [Processessing](https://processing.org) code
+[[Processing]] &mdash; Using FunWithSound from [Processing](https://processing.org) code
