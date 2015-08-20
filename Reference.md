@@ -38,7 +38,7 @@ naturalMinor(note) | Use a natural minor scale with the specified MIDI note numb
 harmonicMinor(note) | Use a harmonic minor scale with the specified MIDI note number as the root
 melodicMinor(note) | Use a melodic minor scale with the specified MIDI note number as the root
 
-Example:
+Examples:
 
 ```java
 // 220 beats per minute, 8 beats per measure
@@ -192,4 +192,26 @@ Figure basichihatf = pf(basichihatr, 42, drums);
 
 ## Scheduling Figures to be played
 
-Figures are the building blocks of a composition.  The `add`, `add1`, and `at` methods schedule them to be played at specified times.
+Figures are the building blocks of a composition.  There are a number of methods that will add Figures to a composition.
+
+One concept that is important in scheduling Figures to be played is the *current measure*.  The current measure starts out as 0, which is the first measure of the composition.  All of the methods whose names begin with "add" increase the current measure.  So, a series of calls to the "add" methods will result in Figures being added sequentially.  In contrast, the `at` method schedules a figure to be played at a specific measure, without changing the current measure.
+
+The `add`, `addn`, `addseq`, and `addseqn` methods analyze the start beats of the Strikes contained in the Rhythms within the figure.  For example, if the `add` method is called, and the composition's tempo's number of beats per measure is 8, and the start beats of all Strikes in the added Rhythms are less than 8, then the current measure will increase by 1.  However, if the `add` measure is called, and any of the Strikes has a start beat greater than 8, then the current measure will increase by at least 2.  This is a useful property: it allows you to build the composition sequentially.
+
+The `add`, `addn`, `add1`, and `add1n` methods add a single Figure to the composition.  However, the `gf` method allows you to use these functions to add a group of Figures to be played at the same time.  For example, if `f1`, `f2`, and `f3` are all Figures, then the call
+
+```java
+add(gf(f1, f2, f3));
+```
+
+will add `f1`, `f2`, and `f3` to the composition, to be played at the current measure.
+
+Method | Description
+------ | -----------
+add(figure) | Add given Figure at current measure, increasing the current measure depending on the length of the added Figure
+addn(n,figure) | Equivalent to calling add(figure) n times
+add1(figure) | Add given Figure at current measure, increasing the current measure by exactly 1
+add1n(figure) | Equivalent to calling add1(figure) n times
+addseq(figures) | Equivalent to calling the `add` method for each Figure in the specified sequence of Figures
+addseqn(n,figures) | Equivalent to calling addseq(figures) n times
+at(measure,figure) | Schedule the given Figure to be played at the specified measure, without changing the current measure
