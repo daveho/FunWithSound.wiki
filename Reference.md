@@ -107,6 +107,7 @@ r(strikes) | Create a Rhythm from a sequence of 1 or more Strikes
 rr(strike,spacing,n) | Create a Rhythm by creating n exact copies of given Strike, starting at the original Strike's start beat, separated by a number of beats specified by spacing
 gr(rhythms) | Create a single Rhythm by combining several Rhythms: this is useful for developing pieces of Rhythms individually, and then putting them together
 sr(beat,rhythm) | Create a Rhythm by adding a specified number of beats to the start beat of all of the Strikes in an existing Rhythm: this is useful for "shifting" an existing Rhythm
+pdur(beat) | Specify the duration in beats of percussive Strikes created by the `p` methods: defaults to 0.25
 
 Examples:
 
