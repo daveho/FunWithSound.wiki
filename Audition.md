@@ -69,11 +69,11 @@ void mouseClicked() {
 
 When you run this sketch, you should see a window that looks like this:
 
-(screenshot goes here)
+[[img/p5keyboard.png]]
 
 You can use the up and down arrow keys to move the current octave up or down.  For example, if you move down one octave, the window will look like this:
 
-(screenshot goes here)
+[[img/p5keyboard2.png]]
 
 In this sketch, the composition will not start playing until you click the mouse in the window.  Once you do, you can use the following keyboard keys to play notes in the current octave:
 
