@@ -51,7 +51,6 @@ class MyComp extends Composer {
 MyComp c = new MyComp();
 
 void setup() {
-  smooth();
   background(235);
   size(600,200);
   c.create();
