@@ -20,7 +20,7 @@ You can cut and paste these lines into your composition code.  You will probably
 
 ## Using the computer keyboard with Processing
 
-When you run a Processing sketch using FunWithSound, you will see a piano keyboard at the top of the window.  A one-octave range of the keyboard will be highlighted in green: this is the current octave.  If your composition includes an audition instrument, the following keyboard keys will play notes in the current octave.
+When you run a Processing sketch using FunWithSound, you will see a piano keyboard at the top of the sketch window.  A one-octave range of the keyboard will be highlighted in green: this is the current octave.  If your composition includes an audition instrument, the following keyboard keys will play notes in the current octave.
 
 As a concrete example, here is a Processing sketch that has a simple hi-hat rhythm, and an audition part with a lead synthesizer sound:
 
