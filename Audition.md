@@ -1,13 +1,13 @@
 # Auditioning a live part
 
-If you have a MIDI keyboard connected to your computer, you can play a live part along with your composition.  Simply create an Instrument for the live part (by calling either the `instr` or `percussion` method), and then add the following call to your composition code:
+If you have a MIDI keyboard connected to your computer, or if you are using Processing without a MIDI keyboard, you can play a live part along with your composition.  Simply create an Instrument for the live part (by calling either the `instr` or `percussion` method), and then add the following call to your composition code:
 
 ```java
 // liveInstr is the Instrument you want to play live
 audition(liveInstr);
 ```
 
-As the composition plays, you can use the MIDI keyboard to play along.  When the program finishes, you should see program output similar to the following:
+As the composition plays, you can use your MIDI keyboard (or in Processing, the computer keyboard) to play along.  When the program finishes, you should see program output similar to the following:
 
 ```
 Rhythm rhythm = r(
@@ -17,6 +17,67 @@ Melody melody = m(
 ```
 
 You can cut and paste these lines into your composition code.  You will probably want to rename the variables `rhythm` and `melody` to something more descriptive.  Once these lines have been added, you can use the captured Rhythm and Melody to create a Figure that you can add to the composition.
+
+## Using the computer keyboard with Processing
+
+When you run a Processing sketch using FunWithSound, you will see a piano keyboard at the top of the window.  A one-octave range of the keyboard will be highlighted in green: this is the current octave.  If your composition includes an audition instrument, the following keyboard keys will play notes in the current octave.
+
+As a concrete example, here is a Processing sketch that has a simple hi-hat rhythm, and an audition part with a lead synthesizer sound:
+
+```processing
+import io.github.daveho.funwithsound.*;
+
+FunWithSound fws = new FunWithSound(this);
+
+class MyComp extends Composer {
+  void create() {
+    tempo(150, 8);
+    
+    Instrument drumkit = percussion();
+    Instrument synth = instr(95);
+
+    // Create a simple hihat rhythm figure
+    Rhythm hihatr = rr(p(0), 1, 8);
+    Figure hihatf = pf(hihatr, 42, drumkit);
+    
+    // play hihats for 8 measures
+    add1n(8, hihatf);
+    
+    // play the synth part live
+    audition(synth);
+  }
+}
+
+MyComp c = new MyComp();
+
+void setup() {
+  smooth();
+  background(235);
+  size(600,200);
+  c.create();
+}
+
+void draw() {
+  textSize(24);
+  text("Click to start playback", 160, 130);
+}
+
+void mouseClicked() {
+  fws.play(c);
+}
+```
+
+When you run this sketch, you should see a window that looks like this:
+
+(screenshot goes here)
+
+You can use the up and down arrow keys to move the current octave up or down.  For example, if you move down one octave, the window will look like this:
+
+(screenshot goes here)
+
+In this sketch, the composition will not start playing until you click the mouse in the window.  Once you do, you can use the following keyboard keys to play notes in the current octave:
+
+(diagram goes here)
 
 ## What MIDI keyboards can I use?
 
