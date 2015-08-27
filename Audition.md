@@ -83,7 +83,7 @@ Make sure that you do not have Caps Lock on when you are using the computer keyb
 
 ### Limitations
 
-Key presses and releases are currently not detected with 100% accuracy.  In particular, playing chords involving multiple notes is problematic.  Playing simple melodies should work reasonably well.
+Key presses and releases are currently not detected with 100% accuracy.  In particular, playing chords involving multiple notes is problematic.  Playing simple melodies should work reasonably well.  However, if you have access to a MIDI keyboard, that is a better option.
 
 ## What MIDI keyboards can I use?
 
