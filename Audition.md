@@ -77,7 +77,13 @@ You can use the up and down arrow keys to move the current octave up or down.  F
 
 In this sketch, the composition will not start playing until you click the mouse in the window.  Once you do, you can use the following keyboard keys to play notes in the current octave:
 
-(diagram goes here)
+[[img/p5keys.png]]
+
+Make sure that you do not have Caps Lock on when you are using the computer keyboard to play notes.
+
+### Limitations
+
+Key presses and releases are currently not detected with 100% accuracy.  In particular, playing chords involving multiple notes is problematic.  Playing simple melodies should work reasonably well.
 
 ## What MIDI keyboards can I use?
 
