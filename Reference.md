@@ -40,6 +40,8 @@ naturalMinor(note) | Use a natural minor scale with the specified MIDI note numb
 harmonicMinor(note) | Use a harmonic minor scale with the specified MIDI note number as the root
 melodicMinor(note) | Use a melodic minor scale with the specified MIDI note number as the root
 
+Note that if you do not choose a scale, a default E-flat major scale will be used.
+
 Examples:
 
 ```java
