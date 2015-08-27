@@ -23,6 +23,7 @@ spacing | A real number specifying spacing between Strikes, measured in beats
 octave | An integer octave shift: 1 is up one octave, -1 is down one octave, etc.
 chord | A single Chord
 rhythm | A Rhythm
+rhythms | A sequence of 1 or more Rhythms
 melody | A Melody
 instr | An Instrument
 figure | A Figure
@@ -102,6 +103,8 @@ p(beat) | Create a percussive Strike at given beat using maximum velocity
 p(beat,velocity) | Create a percussive Strike at given beat using specified velocity
 r(strikes) | Create a Rhythm from a sequence of 1 or more Strikes
 rr(strike,spacing,n) | Create a Rhythm by creating n exact copies of given Strike, starting at the original Strike's start beat, separated by a number of beats specified by spacing
+gr(rhythms) | Create a single Rhythm by combining several Rhythms: this is useful for developing pieces of Rhythms individually, and then putting them together
+sr(beat,rhythm) | Create a Rhythm by adding a specified number of beats to the start beat of all of the Strikes in an existing Rhythm: this is useful for "shifting" an existing Rhythm
 
 Examples:
 
