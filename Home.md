@@ -5,3 +5,5 @@ Welcome to the FunWithSound wiki!  All of the information you need to create mus
 [[Reference]] &mdash; A reference for the methods in the `Composer` class, which form a simple domain-specific language for composing music
 
 [[Audition]] &mdash; Using FunWithSound with a MIDI keyboard or (with Processing) the computer keyboard to play a live part, and then add it to your composition
+
+[javadoc](http://daveho.github.io/FunWithSound/api/) &mdash; The API documentation
