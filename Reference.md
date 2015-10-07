@@ -25,6 +25,7 @@ chord | A single Chord
 rhythm | A Rhythm
 rhythms | A sequence of 1 or more Rhythms
 melody | A Melody
+melodies | A sequence of 1 or more Melody objects
 instr | An Instrument
 figure | A Figure
 figures | A sequence of one or more Figures
@@ -135,6 +136,8 @@ an(notes) | Create a Chord with one or more [MIDI note numbers](http://newt.phys
 m(notesOrChords) | Create a Melody consisting of the specified sequence of single notes or Chords; any single notes specified as integers are chosen from the composition's scale
 xn(octave,chord) | Shift a Chord up or down by specified octave shift
 xm(octave,melody) | Shift a Melody up or down by specified octave shift
+gm(melodies) | Combine multiple melodies into a single Melody; the Chords in each input Melody are added to the result Melody in order
+rm(chord,n) | Create a repeated melody by adding n instances of the specified Chord to the result Melody
 
 Examples:
 
