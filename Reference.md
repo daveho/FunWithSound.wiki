@@ -184,7 +184,7 @@ pf(rhythm,note,instr) | Create a percussion Figure by playing specified Rhythm u
 xf(octave,figure) | Transform the melody of a Figure by shifting it up or down by some number of octaves
 gf(figures) | Combine one or more Figures into a single group Figure
 
-Note that percussion Figures created by the `pf` method don't really specify a Melody, since they consist of the same percussion sound being repeated for each Strike in the Rhythm.  If you want to compose a percussion part consisting of multiple percussion sounds (e.g., bass drum and hihat), it is best to create multiple Figures, and schedule them to play at the same time.
+Note that percussion Figures created by the `pf` method don't specify an explicit a Melody, since they consist of the same percussion sound being repeated for each Strike in the Rhythm.  If you want to compose a percussion part consisting of multiple percussion sounds (e.g., bass drum and hihat), it is best to create multiple Figures, and schedule them to play at the same time.
 
 Examples:
 
