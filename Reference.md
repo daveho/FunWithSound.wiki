@@ -98,7 +98,7 @@ Instrument hihat = percussion(M1);
 
 A Rhythm is a sequence of Strikes, where each Strike indicates a start beat, duration, and velocity.
 
-Percussive strikes are a special form of Strike that should be used with percussion instruments.  They have no duration, since (in general) percussion "notes" are not sustained.
+Percussive strikes are a special form of Strike that should be used with percussion instruments.  They have no explicit duration, since (in general) percussion "notes" are not sustained.  Each percussive strike has (by default) an implicit duration of one-quarter of a beat.  Some percussion sounds, such as open hi-hat, do need to have an explicit duration, so you should use the `s` method to specify strikes for these sounds.
 
 Method | Description
 ------ | -----------
