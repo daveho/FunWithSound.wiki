@@ -6,4 +6,6 @@ Welcome to the FunWithSound wiki!  All of the information you need to create mus
 
 [[Audition]] &mdash; Using FunWithSound with a MIDI keyboard or (with Processing) the computer keyboard to play a live part, and then add it to your composition
 
+[[SamplePlayer]] &mdash; How to play samples as part of a composition
+
 [javadoc](http://daveho.github.io/FunWithSound/api/) &mdash; The API documentation
