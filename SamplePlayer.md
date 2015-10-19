@@ -19,7 +19,9 @@ sp.addSample(0, filename, 0.35);
 sp.addSample(1, filename, 3162, 3600, 0.7);
 ```
 
-Samples should be WAV files with a sample rate of 44.1 KHz, and may be either mono or stereo.  Each sample that you add must have a different note number.  You can use any note number in the range 0..127.
+Samples should be WAV files with a sample rate of 44.1 KHz, and may be either mono or stereo.  [Audacity](http://audacityteam.org/) is very useful for editing samples, converting them to WAV format and adjusting the sample rate, finding ranges of a sample to play back, adding effects and fixing artifacts such as clipping, etc.
+
+Each sample that you add must have a different note number.  You can use any note number in the range 0..127.
 
 Once you have defined a sample player instrument and added some samples to it, you can define rhythms and melodies as usual, and create figures where the sample player is the instrument.
 
