@@ -55,7 +55,7 @@ major(51);
 
 ## Creating Instruments
 
-The variants of the `instr` and `percussion` methods are used to create Instruments.
+The variants of the `instr`, `percussion`, `samplePlayer`, and `custom` methods are used to create Instruments.
 
 Method | Description
 ------ | -----------
