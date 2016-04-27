@@ -79,14 +79,8 @@ String ARACHNO =
 String M1 =
   "/home/dhovemey/SoundFonts/m1/HS M1 Drums.sf2";
 
-// use built-in Gervill instrument sounds, using patch 12
-Instrument vibes = instr(12);
-
 // load a soundfont, using patch 39
 Instrument bass = instr(ARACHNO, 39);
-
-// use built-in Gervill percussion sounds
-Instrument kick = percussion();
 
 // use percussion sounds from a soundfont
 Instrument hihat = percussion(M1);
