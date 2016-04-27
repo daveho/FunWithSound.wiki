@@ -59,10 +59,8 @@ The variants of the `instr`, `percussion`, `samplePlayer`, and `custom` methods 
 
 Method | Description
 ------ | -----------
-instr(patch) | Create an Instrument from specified MIDI patch using the default Gervill instrument sounds
 instr(fileName) | Create an Instrument by loading a soundfont specified by the specified filename, using the soundfont's default instrument
 instr(fileName,patch) | Create an Instrument by loading a soundfont specified by the given filename, using specified MIDI patch
-percussion() | Create a percussion Instrument using Gervill's default percussion sounds
 percussion(fileName) | Create a percussion Instrument by loading a soundfont specified by the given filename
 samplePlayer() | Create a sample player Instrument; see the [[SamplePlayer]] page
 custom(n) | Create a custom instrument, where n is the custom instrument number; see the [[CustomInstrument]] page
